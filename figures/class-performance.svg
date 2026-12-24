@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img">
+<title>Reduced-feature class performance</title><desc>Post-hoc sensitivity | Precision and recall are separated to surface comorbidity errors</desc>
+<rect width="1000" height="430" fill="#ffffff"/>
+<rect width="1000" height="8" fill="#087f8c"/>
+<text x="40" y="53" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#10243a" text-anchor="start">Reduced-feature class performance</text>
+<text x="40" y="82" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#536d83" text-anchor="start">Post-hoc sensitivity | Precision and recall are separated to surface comorbidity errors</text>
+<rect x="40.00" y="112.00" width="18.00" height="14.00" rx="3" fill="#3578b8"/>
+<text x="65" y="124" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#536d83" text-anchor="start">Precision</text>
+<rect x="165.00" y="112.00" width="18.00" height="14.00" rx="3" fill="#087f8c"/>
+<text x="190" y="124" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#536d83" text-anchor="start">Recall</text>
+<line x1="240.00" y1="145.00" x2="240.00" y2="365.00" stroke="#e9f0f5" stroke-width="1"/>
+<text x="240.0" y="385" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#536d83" text-anchor="middle">0%</text>
+<line x1="360.00" y1="145.00" x2="360.00" y2="365.00" stroke="#e9f0f5" stroke-width="1"/>
+<text x="360.0" y="385" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#536d83" text-anchor="middle">20%</text>
+<line x1="480.00" y1="145.00" x2="480.00" y2="365.00" stroke="#e9f0f5" stroke-width="1"/>
+<text x="480.0" y="385" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#536d83" text-anchor="middle">40%</text>
+<line x1="600.00" y1="145.00" x2="600.00" y2="365.00" stroke="#e9f0f5" stroke-width="1"/>
+<text x="600.0" y="385" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#536d83" text-anchor="middle">60%</text>
+<line x1="720.00" y1="145.00" x2="720.00" y2="365.00" stroke="#e9f0f5" stroke-width="1"/>
+<text x="720.0" y="385" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#536d83" text-anchor="middle">80%</text>
+<line x1="840.00" y1="145.00" x2="840.00" y2="365.00" stroke="#e9f0f5" stroke-width="1"/>
+<text x="840.0" y="385" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#536d83" text-anchor="middle">100%</text>
+<text x="40" y="175" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#10243a" text-anchor="start">Comorbidity</text>
+<text x="40" y="197" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#536d83" text-anchor="start">n=33  |  FN=26</text>
+<rect x="240.00" y="153.00" width="144.83" height="18.00" rx="3" fill="#3578b8"/>
+<text x="955" y="167" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#10243a" text-anchor="end">24.1%</text>
+<rect x="240.00" y="178.00" width="127.27" height="18.00" rx="3" fill="#087f8c"/>
+<text x="955" y="192" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#10243a" text-anchor="end">21.2%</text>
+<text x="40" y="251" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#10243a" text-anchor="start">Depression</text>
+<text x="40" y="273" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#536d83" text-anchor="start">n=65  |  FN=36</text>
+<rect x="240.00" y="229.00" width="252.17" height="18.00" rx="3" fill="#3578b8"/>
+<text x="955" y="243" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#10243a" text-anchor="end">42.0%</text>
+<rect x="240.00" y="254.00" width="267.69" height="18.00" rx="3" fill="#087f8c"/>
+<text x="955" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#10243a" text-anchor="end">44.6%</text>
+<text x="40" y="327" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#10243a" text-anchor="start">ME/CFS</text>
+<text x="40" y="349" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#536d83" text-anchor="start">n=64  |  FN=40</text>
+<rect x="240.00" y="305.00" width="225.00" height="18.00" rx="3" fill="#3578b8"/>
+<text x="955" y="319" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#10243a" text-anchor="end">37.5%</text>
+<rect x="240.00" y="330.00" width="225.00" height="18.00" rx="3" fill="#087f8c"/>
+<text x="955" y="344" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#10243a" text-anchor="end">37.5%</text>
+<text x="40" y="413" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#536d83" text-anchor="start">FN = false-negative records for that recorded label, not missed clinical diagnoses.</text>
+</svg>
