@@ -1,1 +1,1 @@
-"""Reproducible academic symptom-pattern classification workflow."""
+"""Biomedical data analytics analysis package."""

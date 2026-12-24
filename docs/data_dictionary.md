@@ -23,10 +23,15 @@ The workflow expects the original coursework CSV schema. No units, coding scheme
 
 ### Audit output
 
-- Dataset dimensions and SHA-256 fingerprint; extra column count (extra columns are excluded from modeling).
+- Dataset dimensions and extra column count (extra columns are excluded from modeling). The source fingerprint is written to a separate private provenance file, never the public report.
 - Missing values and missingness fraction per required field; blank strings are treated as missing.
 - Counts of invalid numeric values (including infinities), missing/unsupported labels, fully missing features and class support.
 - Potential range anomalies: negative age/durations, PHQ-9 outside 0–27, sleep duration outside 0–24, nonbinary PEM. These are review flags, not automatic outlier corrections. Verify source coding before use.
 - Duplicate feature vectors (including records with different labels); duplicate full records based on modeled features and target.
 
-No identifier or record-level values are written. A clean audit is a structural check, not confirmation that labels are clinically valid, that records are independent, or that data are representative. Review flags and provenance before training. Repeated participants require a grouped split after obtaining a reliable group identifier; this implementation assumes independent observations.
+The preprocessing pipeline fits numeric median and scaling statistics within training folds; missing/unseen categorical values have explicit encoded levels. No identifier or record-level values are written. A clean audit is a structural check, not confirmation that labels are clinically valid, that records are independent, or that data are representative. Review flags and provenance before training. Repeated participants require a grouped split after obtaining a reliable group identifier; this implementation assumes independent observations.
+
+### Potential target overlap
+
+The executed sensitivity experiment excludes brain fog level, PHQ-9, fatigue severity, PEM presence and PEM duration because these symptom fields may overlap with the construction of the recorded labels. The actual source definitions and collection process are unverified; this is a sensitivity check rather than proof of label leakage.
+

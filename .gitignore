@@ -5,9 +5,12 @@ __pycache__/
 data/
 reports/
 *.csv
-*.joblib
-*.pkl
 *.xlsx
 *.xls
 *.parquet
 *.feather
+*.joblib
+*.pkl
+private_provenance.json
+.pytest_cache/
+
