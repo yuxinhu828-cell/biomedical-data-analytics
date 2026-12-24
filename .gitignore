@@ -7,3 +7,7 @@ reports/
 *.csv
 *.joblib
 *.pkl
+*.xlsx
+*.xls
+*.parquet
+*.feather

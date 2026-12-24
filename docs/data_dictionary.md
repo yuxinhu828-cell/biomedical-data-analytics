@@ -1,6 +1,6 @@
 # Data dictionary and integrity checks
 
-The workflow expects CSV headers matching the archived notebook. No units, coding scheme, scale anchors or collection definitions are assumed beyond the field names; verify against the source documentation.
+The workflow expects the original coursework CSV schema. No units, coding scheme, scale anchors or collection definitions are assumed beyond the field names; verify against the source documentation.
 
 | Field | Expected representation | Meaning inferred from header |
 |---|---|---|
