@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/
+reports/
+*.csv
+*.joblib
+*.pkl
+*.xlsx
+*.xls
+*.parquet
+*.feather
